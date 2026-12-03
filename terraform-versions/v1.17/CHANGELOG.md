@@ -1,6 +1,10 @@
 # Terraform v1.17 – Release Notes
 
-> **Latest version: 1.17.2** (released 2026-11-11)
+> **Latest version: 1.17.3** (released 2026-12-02)
+
+## v1.17.3 (2026-12-02)
+
+## 1.17.3 (December 2, 2026)
 
 ## v1.17.2 (2026-11-11)
 
